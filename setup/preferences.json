@@ -1,0 +1,11 @@
+{
+  "preserveExisting": true,
+  "desktopChannel": "stable",
+  "updatesForNewInstall": "Check",
+  "provider": "user-choice",
+  "model": "provider-default",
+  "account": "system-if-available",
+  "automaticAccountSwitch": false,
+  "remoteAccess": "off-until-approved",
+  "testPrompt": "不要使用工具或修改文件，只回复 OK。"
+}
